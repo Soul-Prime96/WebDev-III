@@ -30,4 +30,12 @@ fs.appendFile("std.txt","\nAge:28",(err,data)=>{
     }
 });
 
-// D=delete
+// D = Delete
+fs.unlink("std.txt", (err) => {
+    if (err) {
+        console.log(`Unsuccessful ${err}`);
+    }
+    else {
+        console.log("File has been deleted");
+    }
+});
